@@ -1,0 +1,12 @@
+streamlit
+scikit-learn
+nltk
+spacy
+sentence-transformers
+PyPDF2
+python-docx
+pandas
+plotly
+matplotlib
+seaborn
+sqlalchemy
